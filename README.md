@@ -54,7 +54,7 @@ The checker lives outside the app on purpose. If probing depended on the same pr
 | Database | Turso (SQLite/libSQL) + Drizzle, all access behind `lib/db` | Portable, free, and a single seam for testing and future migration. |
 | Check indexes | `checks(monitor_id, checked_at)` from day one | The read path is time-ranged queries over a hot table; this is the index that decides whether the dashboard is usable. |
 | Rollups | Hourly and daily tables created in Phase 1, unused at first | Adding them later means a backfill over the hottest table. Creating them early costs nothing. |
-| Probe provenance | Nullable `source` on `check_runs` | Multi-region probing becomes a data change rather than a schema migration. |
+| Probe provenance | Nullable `source` on `checks` | Multi-region probing becomes a data change rather than a schema migration. No separate `check_runs` table in Phase 1. |
 | Regions | Designed for, not built | Out of scope, but the schema should not have to change to admit them. |
 
 ## Scope
