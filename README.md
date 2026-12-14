@@ -2,7 +2,7 @@
 
 > Uptime and incident monitoring, built around one hard constraint: **the public status page must stay truthful while the application is down.**
 
-**Live:** _pending Phase 0 deployment_
+**Live:** [pulse-swart-gamma.vercel.app](https://pulse-swart-gamma.vercel.app)
 **Status:** Phase 0 — rails (deployment, database, caching model)
 
 ---
