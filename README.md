@@ -89,7 +89,7 @@ Honest boundaries of a zero-cost deployment:
 
 | Phase | Build | State |
 |---|---|---|
-| 0 | Deploy scaffold, Turso + Drizzle, Cache Components, `proxy.ts`, CI | in progress |
+| 0 | Deploy scaffold, Turso + Drizzle, Cache Components, `proxy.ts`, CI | done |
 | 1 | Schema, `/api/cron/check`, worker, status page, `/api/revalidate`, kill-the-app test | not started |
 | 2 | Session auth and route groups | not started |
 | 3 | Streaming dashboard, monitor detail, incident history | not started |
