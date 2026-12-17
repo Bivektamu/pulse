@@ -36,10 +36,14 @@ jobs:
       - name: Lint
         run: pnpm lint
 
-      # No environment variables yet: nothing under app/ touches lib/db at build
-      # time. Once Phase 1 renders database-backed pages, this step needs
-      # TURSO_DATABASE_URL / TURSO_AUTH_TOKEN from repository secrets.
+      # The build imports route modules, and lib/db/client throws if
+      # TURSO_DATABASE_URL is unset — but nothing queries the database at build
+      # time yet. Placeholders keep CI secret-free; replace with repository
+      # secrets once a page actually reads the DB during prerender.
       - name: Build
         run: pnpm build
         env:
           NEXT_TELEMETRY_DISABLED: 1
+          TURSO_DATABASE_URL: libsql://ci-placeholder.invalid
+          TURSO_AUTH_TOKEN: ci-placeholder
+          CRON_SECRET: ci-placeholder
