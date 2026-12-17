@@ -1,0 +1,14 @@
+{
+  "name": "pulse-cron",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "APP_URL": "https://pulse-swart-gamma.vercel.app"
+  },
+  "triggers": {
+    "crons": ["* * * * *"]
+  }
+}
